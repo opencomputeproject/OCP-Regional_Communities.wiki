@@ -11,7 +11,7 @@
 * [Peoples Republic of China (Approved)](https://github.com/opencomputeproject/OCP-Regional-PRC-Peoples_Republic_of_China/wiki)
 * [Taiwan (Approved)](https://github.com/opencomputeproject/OCP-Regional-Taiwan/wiki)
 
-==AUSTRALIA/OCEANIA== ===Australia/New Zealand===
+==AUSTRALIA/OCEANIA==
 
 * No approved RCs in this region yet
 
